@@ -9,19 +9,19 @@
 
 ## Timeline Order
 
-1. `shot-01.mp4` - 5 seconds
-2. `shot-02.mp4` - 4 seconds
-3. `shot-03.mp4` - 5 seconds
-4. `shot-04.mp4` - 6 seconds
-5. `shot-05.mp4` - 5 seconds
-6. `shot-06.mp4` - 5 seconds
+1. `shot-01.mp4` - 5 seconds - midnight window silhouette
+2. `shot-02.mp4` - 4 seconds - perfume texture detail
+3. `shot-03.mp4` - 5 seconds - mirror confidence
+4. `shot-04.mp4` - 6 seconds - lounge walk
+5. `shot-05.mp4` - 5 seconds - product hero
+6. `shot-06.mp4` - 5 seconds - midnight signature end card
 
 ## Editing Checklist
 
 - Import all Firefly-generated shots.
 - Create a vertical 9:16 sequence.
 - Trim each shot to the planned duration.
-- Add background music under the full video.
+- Add background music with a stylish late-night pulse.
 - Add narration if needed.
 - Import or generate subtitles.
 - Add brand logo and final call to action.
