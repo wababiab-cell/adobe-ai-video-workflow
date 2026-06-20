@@ -1,0 +1,78 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "DreamShaper_8_pruned.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["1", 1],
+      "text": "masterpiece, best quality, cinematic luxury perfume commercial, elegant crystal perfume bottle on black satin beside a tall city window at midnight, neon city lights reflected in glass, soft volumetric mist, glossy reflections, black and gold luxury color palette, shallow depth of field, dramatic rim light, premium product photography, slow camera push in, high detail, film still, clean composition, vertical advertising shot"
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["1", 1],
+      "text": "low quality, worst quality, blurry, noisy, jpeg artifacts, deformed, distorted, bad composition, watermark, logo, text, nude, explicit, flicker, oversaturated, messy background, extra objects, duplicate bottle, broken glass, warped bottle, bad reflections"
+    }
+  },
+  "4": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 768,
+      "batch_size": 16
+    }
+  },
+  "5": {
+    "class_type": "AnimateDiffLoaderV1",
+    "inputs": {
+      "model": ["1", 0],
+      "latents": ["4", 0],
+      "model_name": "mm_sd15_v2.safetensors",
+      "unlimited_area_hack": false,
+      "beta_schedule": "sqrt_linear (AnimateDiff)"
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["5", 0],
+      "positive": ["2", 0],
+      "negative": ["3", 0],
+      "latent_image": ["5", 1],
+      "seed": 948227,
+      "steps": 22,
+      "cfg": 7.5,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["6", 0],
+      "vae": ["1", 2]
+    }
+  },
+  "8": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": ["7", 0],
+      "fps": 8.0
+    }
+  },
+  "9": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": ["8", 0],
+      "filename_prefix": "midnight_allure_animatediff_dreamshaper_512_quality",
+      "format": "mp4",
+      "codec": "h264"
+    }
+  }
+}
