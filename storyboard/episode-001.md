@@ -4,14 +4,13 @@
 
 - Duration: 30 seconds
 - Format: 9:16 vertical
-- Style: cinematic, sensual, elegant, premium
-- Goal: create a platform-safe sexy fashion and fragrance short with adult talent, moody lighting, and luxury nightlife atmosphere
+- Style: cinematic, elegant, mysterious, premium
+- Goal: create a platform-safe fashion and fragrance short with moody lighting, confident styling, and luxury nightlife atmosphere
 
 ## Safety Direction
 
-- Keep all characters clearly adult.
 - Use elegant wardrobe, confident poses, and stylish camera work.
-- Avoid nudity, explicit sexual acts, or overly graphic body focus.
+- Avoid nudity, explicit sexual content, or overly graphic body focus.
 - Make the tone feel like a luxury perfume or fashion commercial.
 
 ## Shot List
